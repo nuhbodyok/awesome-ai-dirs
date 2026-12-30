@@ -295,6 +295,7 @@ Specialized directories for specific AI niches.
 | [NoCodeFinder](https://www.nocodefinder.com/) | No-code finder directory |
 | [PromptManage Directory](https://promptmanage.com/en/directory) | Prompt management directory |
 | [GPTsDex](https://gptsdex.com/) | GPTs index directory |
+| [Altworthy](https://altworthy.com/is-there-an-ai-for) | AI tools by task for people switching away from Big Tech, with ownership sources |
 
 ## Community & Forum Lists
 
